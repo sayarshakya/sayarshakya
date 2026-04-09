@@ -7,7 +7,7 @@
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=sayarshakya&theme=dark&hide_border=false&cache_seconds=60)
-![](https://streak-stats.demolab.com/?user=sayarshakya&theme=dark)
+![](https://streak-stats.demolab.com/?user=sayarshakya&theme=dark&cache_seconds=0)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sayarshakya&layout=compact&theme=dark)
 
 ---
